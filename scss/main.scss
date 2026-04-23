@@ -1,0 +1,38 @@
+$primary: #ff7a00;
+$dark: #111111;
+$light: #f5f5f5;
+$body-bg: #f8f9fa;
+$body-color: #212529;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.hero-img {
+  max-height: 420px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.car-slide-img {
+  max-width: 360px;
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    max-height: 320px;
+  }
+
+  .car-slide-img {
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 375px) {
+  .hero-img {
+    max-height: 260px;
+  }
+
+  .car-slide-img {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">DriveNow</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Переключить навигацию">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-md-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#advantages">Преимущества</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cars">Автомобили</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacts">Контакты</a>
+            </li>
+            <li class="nav-item mt-2 mt-md-0 ms-md-3">
+              <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#bookingModal">Забронировать</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6">
+            <h1 class="display-4 fw-bold mb-3">Аренда авто за 2 минуты</h1>
+            <p class="lead text-muted mb-4">Без залога, по всей стране. Выбирайте подходящий автомобиль и бронируйте онлайн по выгодным ценам.</p>
+
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <button class="btn btn-primary btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#bookingModal">Выбрать авто</button>
+              <a class="btn btn-outline-dark btn-lg" href="#cars">Узнать больше</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <img src="hero-pic.png" alt="Автомобиль для аренды" class="img-fluid hero-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary" id="advantages">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Наши преимущества</h2>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 text-center">
+              <div class="card-body p-4">
+                <div class="mb-3">
+                  <i class="bi bi-shield-check fs-1 text-primary"></i>
+                </div>
+                <h5 class="card-title">Без залога</h5>
+                <p class="card-text text-muted mb-0">Оформляйте аренду быстро и без лишних условий.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 text-center">
+              <div class="card-body p-4">
+                <div class="mb-3">
+                  <i class="bi bi-headset fs-1 text-primary"></i>
+                </div>
+                <h5 class="card-title">Поддержка 24/7</h5>
+                <p class="card-text text-muted mb-0">Мы всегда на связи и готовы помочь в любой ситуации.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 text-center">
+              <div class="card-body p-4">
+                <div class="mb-3">
+                  <i class="bi bi-lightning-charge fs-1 text-primary"></i>
+                </div>
+                <h5 class="card-title">Быстрое оформление</h5>
+                <p class="card-text text-muted mb-0">Бронирование автомобиля занимает всего пару минут.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 text-center">
+              <div class="card-body p-4">
+                <div class="mb-3">
+                  <i class="bi bi-car-front fs-1 text-primary"></i>
+                </div>
+                <h5 class="card-title">Большой выбор</h5>
+                <p class="card-text text-muted mb-0">Автомобили на каждый день, поездки и особые случаи.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="cars">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Популярные автомобили</h2>
+
+        <div id="carsCarousel" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="card border-0 text-center bg-transparent">
+                <img src="car-1.png" class="img-fluid rounded mx-auto d-block car-slide-img" alt="BMW 3 Series" />
+                <div class="card-body">
+                  <h5 class="card-title mb-2">BMW 3 Series</h5>
+                  <p class="text-muted mb-0">от 4 500 ₽ / день</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="card border-0 text-center bg-transparent">
+                <img src="car-2.png" class="img-fluid rounded mx-auto d-block car-slide-img" alt="Mercedes C-Class" />
+                <div class="card-body">
+                  <h5 class="card-title mb-2">Mercedes C-Class</h5>
+                  <p class="text-muted mb-0">от 5 500 ₽ / день</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="card border-0 text-center bg-transparent">
+                <img src="car-3.png" class="img-fluid rounded mx-auto d-block car-slide-img" alt="Audi A4" />
+                <div class="card-body">
+                  <h5 class="card-title mb-2">Audi A4</h5>
+                  <p class="text-muted mb-0">от 4 800 ₽ / день</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#carsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+            <span class="visually-hidden">Предыдущий</span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#carsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+            <span class="visually-hidden">Следующий</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Категории автомобилей</h2>
+
+        <ul class="nav nav-tabs justify-content-center mb-4" id="carsTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="econom-tab" data-bs-toggle="tab" data-bs-target="#econom-pane" type="button" role="tab" aria-controls="econom-pane" aria-selected="true">Эконом</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="business-tab" data-bs-toggle="tab" data-bs-target="#business-pane" type="button" role="tab" aria-controls="business-pane" aria-selected="false">Бизнес</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="premium-tab" data-bs-toggle="tab" data-bs-target="#premium-pane" type="button" role="tab" aria-controls="premium-pane" aria-selected="false">Премиум</button>
+          </li>
+        </ul>
+
+        <div class="tab-content bg-white border rounded p-4 p-lg-5" id="carsTabsContent">
+          <div class="tab-pane fade show active" id="econom-pane" role="tabpanel" aria-labelledby="econom-tab" tabindex="0">
+            <h3 class="h2 fw-bold mb-3">Эконом класс</h3>
+            <p class="text-muted mb-4">Надёжные и экономичные автомобили для комфортных поездок по городу и за его пределами.</p>
+            <ul class="mb-0">
+              <li class="mb-2">Низкий расход топлива</li>
+              <li class="mb-2">Доступные цены</li>
+              <li>Идеально для города</li>
+            </ul>
+          </div>
+
+          <div class="tab-pane fade" id="business-pane" role="tabpanel" aria-labelledby="business-tab" tabindex="0">
+            <h3 class="h2 fw-bold mb-3">Бизнес класс</h3>
+            <p class="text-muted mb-4">Комфортные автомобили для деловых поездок, встреч и путешествий с повышенным удобством.</p>
+            <ul class="mb-0">
+              <li class="mb-2">Повышенный уровень комфорта</li>
+              <li class="mb-2">Современное оснащение</li>
+              <li>Подходит для деловых поездок</li>
+            </ul>
+          </div>
+
+          <div class="tab-pane fade" id="premium-pane" role="tabpanel" aria-labelledby="premium-tab" tabindex="0">
+            <h3 class="h2 fw-bold mb-3">Премиум класс</h3>
+            <p class="text-muted mb-4">Автомобили высокого уровня для особых случаев, важных встреч и поездок с максимальным комфортом.</p>
+            <ul class="mb-0">
+              <li class="mb-2">Премиальные модели</li>
+              <li class="mb-2">Максимальный комфорт в дороге</li>
+              <li>Подходит для особых событий</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="faq">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Часто задаваемые вопросы</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">Какие документы нужны для аренды?</button>
+            </h2>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Обычно нужен паспорт и водительское удостоверение.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">Есть ли ограничение по пробегу?</button>
+            </h2>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Условия зависят от выбранного тарифа и автомобиля.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">Можно ли вернуть авто раньше?</button>
+            </h2>
+            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Да, но итоговые условия аренды зависят от срока и тарифа.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary" id="booking">
+      <div class="container">
+        <div class="card">
+          <div class="card-body p-4 p-lg-5">
+            <h2 class="fw-bold mb-3">Забронируйте автомобиль</h2>
+            <p class="text-muted mb-4">Оставьте заявку, и мы свяжемся с вами для подтверждения бронирования.</p>
+
+            <form class="row g-3 needs-validation" novalidate>
+              <div class="col-12 col-md-6">
+                <label for="name" class="form-label">Ваше имя</label>
+                <input type="text" class="form-control" id="name" placeholder="Введите имя" required />
+                <div class="invalid-feedback">Введите имя.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="phone" class="form-label">Телефон</label>
+                <input type="tel" class="form-control" id="phone" placeholder="+7 (900) 123-45-67" required />
+                <div class="invalid-feedback">Введите телефон.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="date" class="form-label">Дата аренды</label>
+                <input type="date" class="form-control" id="date" required />
+                <div class="invalid-feedback">Выберите дату.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="category" class="form-label">Категория авто</label>
+                <select class="form-select" id="category" required>
+                  <option value="">Выберите категорию</option>
+                  <option>Эконом</option>
+                  <option>Бизнес</option>
+                  <option>Премиум</option>
+                </select>
+                <div class="invalid-feedback">Выберите категорию.</div>
+              </div>
+
+              <div class="col-12">
+                <button class="btn btn-primary" type="submit">Отправить заявку</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-4 bg-white border-top" id="contacts">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <h5 class="fw-bold">DriveNow</h5>
+            <p class="text-muted mb-0">Аренда автомобилей по всей стране</p>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <h6 class="fw-bold">Контакты</h6>
+            <p class="text-muted mb-1">+7 (900) 123-45-67</p>
+            <p class="text-muted mb-0">info@drivenow.ru</p>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <h6 class="fw-bold">Адрес</h6>
+            <p class="text-muted mb-0">Москва, ул. Ленина, 25</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Быстрое бронирование</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+
+          <div class="modal-body">
+            <form class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="modalName" class="form-label">Ваше имя</label>
+                <input type="text" class="form-control" id="modalName" placeholder="Введите имя" required />
+                <div class="invalid-feedback">Введите имя.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="modalPhone" class="form-label">Телефон</label>
+                <input type="tel" class="form-control" id="modalPhone" placeholder="+7 (900) 123-45-67" required />
+                <div class="invalid-feedback">Введите телефон.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="modalDate" class="form-label">Дата аренды</label>
+                <input type="date" class="form-control" id="modalDate" required />
+                <div class="invalid-feedback">Выберите дату.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Забронировать</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (() => {
+        const forms = document.querySelectorAll(".needs-validation");
+
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+
+              form.classList.add("was-validated");
+            },
+            false,
+          );
+        });
+      })();
+    </script>
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
